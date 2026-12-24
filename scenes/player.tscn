@@ -328,10 +328,19 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(16, 30)
+
 [node name="player" type="CharacterBody2D" unique_id=1597250365]
-scale = Vector2(2, 2)
 script = ExtResource("1_dqkch")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=550342300]
 sprite_frames = SubResource("SpriteFrames_wvhbo")
 animation = &"walk-right"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=968552156]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=139285429]
+zoom = Vector2(2.5, 2.5)
