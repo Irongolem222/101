@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://sso8oalh2ia8" path="res://assets/juss for demo/ui pls/batton7.png" id="6_ib7db"]
 [ext_resource type="Texture2D" uid="uid://br1p0mtc8k7ib" path="res://assets/juss for demo/ui pls/batton8.png" id="7_frs5l"]
 [ext_resource type="Texture2D" uid="uid://va34napduhsb" path="res://assets/juss for demo/ui&playerr3.png" id="8_cs5ya"]
+[ext_resource type="Texture2D" uid="uid://bes4aeohlo2ib" path="res://assets/juss for demo/ui pls/title2.png" id="9_mykxm"]
 
 [node name="title screen" type="Control" unique_id=131897443]
 layout_mode = 3
@@ -25,14 +26,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.14406264, 0.14406255, 0.1440624, 1)
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=443898958]
-layout_mode = 0
-offset_left = 33.0
-offset_top = 24.0
-offset_right = 413.0
-offset_bottom = 282.0
-texture = ExtResource("1_3yumr")
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=199239769]
 layout_mode = 0
@@ -66,7 +59,18 @@ texture_pressed = ExtResource("7_frs5l")
 
 [node name="TextureRect2" type="TextureRect" parent="." unique_id=705662766]
 layout_mode = 0
-offset_left = 488.0
-offset_right = 1162.0
-offset_bottom = 643.0
+offset_left = 480.0
+offset_top = -1.0
+offset_right = 1154.0
+offset_bottom = 648.0
 texture = ExtResource("8_cs5ya")
+
+[node name="TextureButton4" type="TextureButton" parent="." unique_id=1156254876]
+layout_mode = 0
+offset_left = 98.0
+offset_top = 80.0
+offset_right = 238.0
+offset_bottom = 180.0
+scale = Vector2(2, 2)
+texture_normal = ExtResource("1_3yumr")
+texture_pressed = ExtResource("9_mykxm")
