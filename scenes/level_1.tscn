@@ -517,9 +517,15 @@ position = Vector2(253, 542)
 
 [node name="TaskBox" type="Area2D" parent="." unique_id=1063360677]
 
+<<<<<<< HEAD
+[node name="TextureRect" type="TextureRect" parent="TaskBox" unique_id=2022347440]
+offset_right = 40.0
+offset_bottom = 40.0
+=======
 [node name="TextureRect" type="TextureRect" parent="TaskBox" unique_id=2078128934]
 offset_left = 79.0
 offset_top = 537.0
 offset_right = 179.0
 offset_bottom = 665.0
 texture = ExtResource("3_rus8k")
+>>>>>>> 22202d5dc5cfd4e7970e7dc0b4eca5b25530330a
