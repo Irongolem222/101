@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://trdxauynl80h" path="res://assets/juss for demo/tiles1.png" id="1_3hls8"]
 [ext_resource type="PackedScene" uid="uid://8hc3f6pd3rbl" path="res://scenes/player.tscn" id="2_hbghi"]
+[ext_resource type="Texture2D" uid="uid://b00n00s5pegny" path="res://text box/level1.png" id="3_rus8k"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hbghi"]
 texture = ExtResource("1_3hls8")
@@ -515,3 +516,10 @@ tile_set = SubResource("TileSet_wvhbo")
 position = Vector2(253, 542)
 
 [node name="TaskBox" type="Area2D" parent="." unique_id=1063360677]
+
+[node name="TextureRect" type="TextureRect" parent="TaskBox" unique_id=2078128934]
+offset_left = 84.0
+offset_top = 496.0
+offset_right = 184.0
+offset_bottom = 624.0
+texture = ExtResource("3_rus8k")
