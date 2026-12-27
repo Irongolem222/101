@@ -515,3 +515,7 @@ tile_set = SubResource("TileSet_wvhbo")
 position = Vector2(253, 542)
 
 [node name="TaskBox" type="Area2D" parent="." unique_id=1063360677]
+
+[node name="TextureRect" type="TextureRect" parent="TaskBox" unique_id=2022347440]
+offset_right = 40.0
+offset_bottom = 40.0
