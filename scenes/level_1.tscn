@@ -2,6 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://trdxauynl80h" path="res://assets/juss for demo/tiles1.png" id="1_3hls8"]
 [ext_resource type="PackedScene" uid="uid://8hc3f6pd3rbl" path="res://scenes/player.tscn" id="2_hbghi"]
+[ext_resource type="Texture2D" uid="uid://1u4qu63v3k5a" path="res://text box/image.png" id="3_rus8k"]
+[ext_resource type="PackedScene" uid="uid://7kfkrnnwc0ht" path="res://scenes/pillow.tscn" id="4_5xbjy"]
+[ext_resource type="Script" uid="uid://0pkfag4t7irk" path="res://gd scrpt/bed_spot.gd" id="5_4nkto"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hbghi"]
 texture = ExtResource("1_3hls8")
@@ -504,6 +507,9 @@ texture = ExtResource("1_3hls8")
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_hbghi")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(83, 79)
+
 [node name="Level1" type="Node2D" unique_id=1986720687]
 position = Vector2(0, 188)
 
@@ -515,3 +521,32 @@ tile_set = SubResource("TileSet_wvhbo")
 position = Vector2(253, 542)
 
 [node name="TaskBox" type="Area2D" parent="." unique_id=1063360677]
+
+[node name="TextureRect" type="TextureRect" parent="TaskBox" unique_id=1157367228]
+offset_left = 96.0
+offset_top = 531.0
+offset_right = 196.0
+offset_bottom = 659.0
+texture = ExtResource("3_rus8k")
+
+[node name="Pillow" parent="." unique_id=695828335 instance=ExtResource("4_5xbjy")]
+position = Vector2(450, 487)
+
+[node name="Pillow2" parent="." unique_id=1438392684 instance=ExtResource("4_5xbjy")]
+position = Vector2(6, 450)
+
+[node name="spot 1" type="Marker2D" parent="." unique_id=1419140196]
+position = Vector2(432, 213)
+
+[node name="spot 2" type="Marker2D" parent="." unique_id=684225043]
+position = Vector2(401, 213)
+
+[node name="BedSpot" type="Area2D" parent="." unique_id=1198532748]
+script = ExtResource("5_4nkto")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BedSpot" unique_id=1369684512]
+position = Vector2(426.5, 232.5)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[connection signal="body_entered" from="BedSpot" to="BedSpot" method="_on_body_entered"]
+[connection signal="body_exited" from="BedSpot" to="BedSpot" method="_on_body_exited"]
