@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://7kfkrnnwc0ht"]
 
 [ext_resource type="Texture2D" uid="uid://dd7y53wm8p5ds" path="res://assets/juss for demo/pillow.png" id="1_hg3ry"]
+[ext_resource type="Script" uid="uid://jxiru6qpcti1" path="res://gd scrpt/pillow.gd" id="1_wxprh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
 size = Vector2(27, 15)
 
 [node name="Pillow" type="Area2D" unique_id=695828335]
+script = ExtResource("1_wxprh")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1870677887]
 position = Vector2(15, 7)
@@ -14,3 +16,6 @@ texture = ExtResource("1_hg3ry")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1810422513]
 position = Vector2(13.5, 7.5)
 shape = SubResource("RectangleShape2D_wvhbo")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
