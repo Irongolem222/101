@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b5d8wlbsdhkq6"]
+
+[ext_resource type="Texture2D" uid="uid://cmv2u01ji02c" path="res://assets/juss for demo/blanket1.png" id="1_jptt4"]
+[ext_resource type="Script" uid="uid://jd7yikhpcjtn" path="res://scenes/blanket.gd" id="1_ljjbo"]
+[ext_resource type="Texture2D" uid="uid://cx1u856fbexf3" path="res://assets/juss for demo/blanket2.png" id="3_xjrpw"]
+[ext_resource type="Texture2D" uid="uid://dxl6p05tv21al" path="res://assets/juss for demo/blanket3.png" id="4_bndg8"]
+[ext_resource type="Texture2D" uid="uid://mijobj575cr2" path="res://assets/juss for demo/blanket4.png" id="5_a8ht7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(48, 31)
+
+[node name="Blanket" type="Area2D" unique_id=1820274752]
+texture_filter = 1
+script = ExtResource("1_ljjbo")
+stages = Array[Texture2D]([ExtResource("1_jptt4"), ExtResource("3_xjrpw"), ExtResource("4_bndg8"), ExtResource("5_a8ht7")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1509609625]
+texture = ExtResource("1_jptt4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=175559584]
+position = Vector2(-2, -1.5)
+shape = SubResource("RectangleShape2D_wvhbo")
