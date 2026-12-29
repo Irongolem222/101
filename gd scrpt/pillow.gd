@@ -19,7 +19,9 @@ func _unhandled_input(event):
 	if not carried:
 		carried = true
 		return
+	print("trying to place")
 	for area in get_overlapping_areas():
+		print(area.name, " ", area.get_groups())
 		if area.is_in_group("bed"):
 			carried = false
 			placed = true
