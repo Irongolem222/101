@@ -8,7 +8,7 @@ func _ready():
 		if i == 1:
 			button.pressed.connect(_on_level1_pressed)
 		else:
-			button.pressed.connect($"underconstruction??".show)
+			button.pressed.connect($"under construction!!".show)
 
 
 func _on_level1_pressed():
