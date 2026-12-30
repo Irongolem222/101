@@ -5,9 +5,10 @@ extends Control
 func _ready():
 	for i in range(1, 25):
 		var button = find_child("level" + str(i))
-		button.disabled = i != 1
 		if i == 1:
 			button.pressed.connect(_on_level1_pressed)
+		else:
+			button.pressed.connect($"underconstruction??".show)
 
 
 func _on_level1_pressed():

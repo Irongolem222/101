@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://csqkiee30jl21"]
+
+[ext_resource type="Texture2D" uid="uid://va34napduhsb" path="res://assets/juss for demo/ui&playerr3.png" id="1_ilt2w"]
+[ext_resource type="Script" uid="uid://brqfvtjrubvvd" path="res://gd scrpt/endscene.gd" id="1_r8m18"]
+
+[node name="endscene" type="Control" unique_id=531175744]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r8m18")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=327362495]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14406264, 0.14406255, 0.1440624, 1)
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1203380849]
+layout_mode = 0
+offset_left = 480.0
+offset_top = -1.0
+offset_right = 1154.0
+offset_bottom = 648.0
+texture = ExtResource("1_ilt2w")
+
+[node name="Label" type="Label" parent="." unique_id=421614945]
+layout_mode = 0
+offset_left = 195.0
+offset_top = 49.0
+offset_right = 911.0
+offset_bottom = 124.0
+text = "u prob wonn yeahh u won ,. u might be wondering tf is that it and honestly yeah ,.. 
+this game actually made me bored so this works prob ,. cz it is meant to make u bored also ,. 
+this is like prototypes prototype sooo lower ur god damn expectations"
+
+[node name="playagain" type="Button" parent="." unique_id=1887181255]
+layout_mode = 0
+offset_left = 203.0
+offset_top = 147.0
+offset_right = 408.0
+offset_bottom = 205.0
+theme_override_colors/font_color = Color(1, 0.6210423, 0.56365764, 1)
+theme_override_font_sizes/font_size = 36
+text = "play again"
+
+[connection signal="pressed" from="playagain" to="." method="_on_playagain_pressed"]
