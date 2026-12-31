@@ -1,6 +1,6 @@
 # 101 
 
-## a 2d top-down game ,.. in which u arre a doody and sometimes a blob ,.. and u have to free ur fellows in order to get him to his home.
+## a 2d top-down game ,.. abt u doing things alone like boring tasks to know urself better  ,...
 
 ## play : [https://irongolemm.itch.io/peckbeckk]
 
@@ -10,30 +10,29 @@
 
 
 
-## The idea:
+## what can u play :
 
-- Doody is a tiny creature with leaves as his ears who gets squashed, stuck and smeared when he is alone. The friends he frees are the only thing that gets him home.
+- level one : 1.carry pillows to bed ,. 2.click blanket untill its folded . walk into the mattress after finishing the tasks 
 
-- You smash yourself into a blob to squeeze through gaps that doody could fit in , then turn back into doody to carry on. Every tied doodyy you free = +1 score u need to free all ur frnd in order to reach home , and the exit pipe only works once all of them are free. You cannot finish this game alone.
+## why just one level :
+
+- this game started as 30 tasks that makes u do boring tasks but these boring create soo much impact that we really arnt aware off ,. but what i realized was making this game was itself 10x boring than the tasks but it really taught me soo much this was my first top down game ,. yeah i made some new mechanics used ai for assistance ,. learned soo much abt how to make new mechanics ,. soo this was something out of my comfort zone ,.
+- so due to scope creep and stuff i decided to make only one level so i will test stuff and later on work on this game to make it more polished   
 
 ## How to play
 - a/<= : left
 - d/=> : right
 - space/w : jump
-- r = regenerate 
+- e = interact [picking up pillows and droping them off] 
 
 ## Things in the level
 
-big man has a hammer : touching it smashes doody into a blob. The blob is slower , but it fits through small gaps.
-R: turns the blob back into doody, but only if there is room above you.
-Mushrooms: turn the blob back into doody wherever you touch one, even in a tight spot.alsoo the if u touch the mushrooms once it vaporss off
-tied doodiess: touching one frees a friend and +1 to your score.
-Pipe: the exit. It only opens once the score equals the total number of cages.
-alsoo if u dumb enpugh to fall in the void or something u respawn 👍
+A title screen with super satisfying buttons-start-settings & a small music button ,a level screen with 24 levels but only one is playable .,A weird character that possibly jumps arnd which is u ofc,.A task box that shows u what tasks are u supposed to do incase u cant figure out ,.Two small sized pillows you can pick up and carry and place them on the bed ,.a blanket that folds in stages as you click it,. a music button and also bg music also so u actually mute something,.. a under constructions button that pops up when u click other levels that dont work ,.a settings button that sayss no settings for u cz admin abooz
+
 
 ### made by blobthebuilder / pradnesh / IronGolemm
 
 ##### credits and ai usage:
-- Visual inspiration: Deaths of Peck.
-- used ai only for debugging and used some old code from previous projects which were made by me
-- also this was supposed to  be a big scoped game but i overestimated ,.. nvm i will make more over scoped gamesss 
+- Visual inspiration: a random reel which had 200 likes on it ,. and a book 
+- used ai only for debugging and understanding new mechanics  and used some old code from previous projects which were made by me, also ai code was directly copy pasted 👍
+- also this was supposed to be over scoped game which had 100 tasks first then it shifted to 30 and eventually only one was made 🫠 soo.. plss
