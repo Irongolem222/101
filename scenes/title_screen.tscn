@@ -39,7 +39,7 @@ scale = Vector2(2, 2)
 texture_normal = ExtResource("2_cs5ya")
 texture_pressed = ExtResource("3_mykxm")
 
-[node name="TextureButton2" type="TextureButton" parent="." unique_id=1777478894]
+[node name="settings" type="TextureButton" parent="." unique_id=1777478894]
 layout_mode = 0
 offset_left = 160.0
 offset_top = 330.0
@@ -49,7 +49,17 @@ scale = Vector2(2, 2)
 texture_normal = ExtResource("4_tklts")
 texture_pressed = ExtResource("5_u26n3")
 
-[node name="TextureButton3" type="TextureButton" parent="." unique_id=107000267]
+[node name="settingstext" type="Label" parent="settings" unique_id=1156369662]
+visible = false
+texture_filter = 1
+layout_mode = 0
+offset_left = -42.0
+offset_top = 41.5
+offset_right = 112.0
+offset_bottom = 64.5
+text = "No settings for uuu!"
+
+[node name="musicbutton" type="TextureButton" parent="." unique_id=107000267]
 layout_mode = 0
 offset_left = -28.0
 offset_top = 559.0
@@ -78,3 +88,5 @@ texture_normal = ExtResource("1_3yumr")
 texture_pressed = ExtResource("9_mykxm")
 
 [connection signal="pressed" from="startbutton" to="." method="_on_startbutton_pressed"]
+[connection signal="pressed" from="settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="musicbutton" to="." method="_on_musicbutton_pressed"]

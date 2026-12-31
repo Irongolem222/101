@@ -13,3 +13,7 @@ func _ready():
 
 func _on_level1_pressed():
 	get_tree().change_scene_to_file("res://scenes/level_1.tscn")
+
+
+func _on_musicbutton_pressed() -> void:
+	Music.stream_paused = not Music.stream_paused

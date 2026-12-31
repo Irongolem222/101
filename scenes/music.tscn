@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bcj40kb256pec"]
+
+[ext_resource type="AudioStream" uid="uid://duqup5aongm0d" path="res://song/djlofi-pixel-dreams-259187.mp3" id="1_05ggv"]
+
+[node name="music" type="AudioStreamPlayer" unique_id=256580253]
+stream = ExtResource("1_05ggv")
+autoplay = true
