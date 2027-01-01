@@ -1,12 +1,14 @@
 # 101 
 
 ## a 2d top-down game ,.. abt u doing things alone like boring tasks to know urself better  ,...
+s
+## play : [https://irongolemm.itch.io/101]
 
-## play : [https://irongolemm.itch.io/peckbeckk]
+<img width="640" height="356" alt="image" src="https://github.com/user-attachments/assets/7bc275d4-7d2c-425e-85e0-f099c9935196" />
 
-<img width="674" height="354" alt="image" src="https://github.com/user-attachments/assets/923be52e-9ddb-46a7-a2ea-19b0b449fb5b" />
 
-<img width="480" height="265" alt="image_480" src="https://github.com/user-attachments/assets/cd74ab38-5d39-467e-99ac-5be931c3bdbe" />
+<img width="630" height="355" alt="image" src="https://github.com/user-attachments/assets/6d572b37-a728-4ee5-825e-242367bdaa72" />
+
 
 
 
